@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./assets/profile-banner.png" width="100%" alt="Krishna Rathod - AI/ML Engineer" />
+</p>
 # Hey, I'm Krishna! 
 
 ### AI/ML Engineer | Deep Learning | Research Enthusiast
